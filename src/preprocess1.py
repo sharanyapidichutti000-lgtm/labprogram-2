@@ -6,8 +6,8 @@ from sklearn.preprocessing import StandardScaler
 def preprocess_data():
     
     # Load dataset
-    data = pd.read_csv("data/Irisdataset.csv")
-    # Create DataFrame
+    data = pd.read_csv("src//data//Irisdataset.csv")
+
     df = pd.DataFrame(data)
 
     # Display the DataFrame
